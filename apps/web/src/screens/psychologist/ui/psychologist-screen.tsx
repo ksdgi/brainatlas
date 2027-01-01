@@ -4,11 +4,12 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AskQuestion, usePostQuestion } from '@/features/ask-question';
 import { SiteFooter } from '@/widgets/site-footer';
-import { SiteHeader } from '@/widgets/site-header';
+import { NAV_KEY, SiteHeader } from '@/widgets/site-header';
 import { MAIN_CONTENT_ID, PSYCHOLOGIST_SESSION_DATE, TURNSTILE_SITE_KEY } from '@/shared/config';
 import { useLocale } from '@/shared/i18n';
 import { formatDayMonth } from '@/shared/lib';
-import { PageHeading, Section } from '@/shared/ui';
+import { PageHeading, Panel, Section, SectionHeading } from '@/shared/ui';
+import { PopularQuestions } from './popular-questions';
 import { QuestionCounter } from './question-counter';
 
 export const PsychologistScreen = (): ReactNode => {
@@ -19,7 +20,7 @@ export const PsychologistScreen = (): ReactNode => {
   return (
     <div className="flex min-h-screen flex-col">
       <title>{t('meta.title')}</title>
-      <SiteHeader />
+      <SiteHeader activeItem={NAV_KEY.PSYCHOLOGIST} />
       <main id={MAIN_CONTENT_ID} className="flex-1">
         <Section>
           <PageHeading
@@ -27,10 +28,25 @@ export const PsychologistScreen = (): ReactNode => {
             title={t('title')}
             lead={t('lead', { date: formatDayMonth(PSYCHOLOGIST_SESSION_DATE, locale) })}
           />
-          <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-6 md:grid-cols-[minmax(0,1fr)_18rem]">
-            <AskQuestion onSubmit={postQuestion} siteKey={TURNSTILE_SITE_KEY} />
-            <QuestionCounter />
+          <div className="grid grid-cols-[minmax(0,1fr)] items-start gap-10 md:grid-cols-2 md:gap-6">
+            <div className="flex flex-col gap-6">
+              <PopularQuestions />
+              <QuestionCounter />
+            </div>
+            <div className="flex flex-col gap-6">
+              <h2 className="m-0 text-heading-lg font-extrabold tracking-heading">
+                {t('next.title')}
+              </h2>
+              <AskQuestion onSubmit={postQuestion} siteKey={TURNSTILE_SITE_KEY} />
+              <p className="m-0 text-body font-semibold">{t('next.date')}</p>
+            </div>
           </div>
+        </Section>
+        <Section>
+          <SectionHeading title={t('about.title')} />
+          <Panel>
+            <p className="m-0 text-body text-muted">{t('about.text')}</p>
+          </Panel>
         </Section>
       </main>
       <SiteFooter />

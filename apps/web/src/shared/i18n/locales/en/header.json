@@ -3,11 +3,11 @@
   "skip": "Skip to content",
   "nav": {
     "label": "Site sections",
-    "course": "Topics",
+    "atlas": "3D atlas",
     "workbook": "Workbook",
     "quiz": "Quiz",
-    "atlas": "3D atlas",
     "library": "Library",
+    "psychologist": "Ask a psychologist",
     "reviews": "Reviews"
   },
   "menu": {
