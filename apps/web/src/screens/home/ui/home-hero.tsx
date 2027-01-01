@@ -5,7 +5,13 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { localePath, ROUTE, SECTION_ID, toSectionAnchor } from '@/shared/config';
 import { useLocale } from '@/shared/i18n';
-import { BUTTON_VARIANT, ButtonLink, PageHeading } from '@/shared/ui';
+import {
+  BUTTON_VARIANT,
+  ButtonLink,
+  PageHeading,
+  TEXT_LINK_UNDERLINE,
+  TextLink,
+} from '@/shared/ui';
 import { AtlasEmbed } from './atlas-embed';
 
 export const HomeHero = (): ReactNode => {
@@ -23,6 +29,13 @@ export const HomeHero = (): ReactNode => {
             {t('hero.openBook')}
           </ButtonLink>
         </div>
+        <TextLink
+          href={localePath(ROUTE.PSYCHOLOGIST, locale)}
+          underline={TEXT_LINK_UNDERLINE.ALWAYS}
+          className="self-start text-nav"
+        >
+          {t('hero.partner')}
+        </TextLink>
       </div>
       <AtlasEmbed />
     </section>
