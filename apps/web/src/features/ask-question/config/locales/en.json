@@ -8,9 +8,9 @@
   "lead": "On {{date}} we held a call with a psychologist. We received 40 questions in a week.",
   "popular": {
     "title": "The 3 most popular questions",
-    "first": "The first question will appear here soon.",
-    "second": "The second question will appear here soon.",
-    "third": "The third question will appear here soon."
+    "first": "How exactly does depression show itself, and how is it different from ordinary stress?",
+    "second": "Why do I lose focus so quickly?",
+    "third": "How do I deal with burnout while studying?"
   },
   "next": {
     "title": "Ask the psychologist your question for the next call",
