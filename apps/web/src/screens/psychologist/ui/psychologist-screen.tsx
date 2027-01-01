@@ -5,10 +5,22 @@ import { useTranslation } from 'react-i18next';
 import { AskQuestion, usePostQuestion } from '@/features/ask-question';
 import { SiteFooter } from '@/widgets/site-footer';
 import { NAV_KEY, SiteHeader } from '@/widgets/site-header';
-import { MAIN_CONTENT_ID, PSYCHOLOGIST_SESSION_DATE, TURNSTILE_SITE_KEY } from '@/shared/config';
+import {
+  MAIN_CONTENT_ID,
+  PSYCHOLOGIST_CONTACT,
+  PSYCHOLOGIST_SESSION_DATE,
+  TURNSTILE_SITE_KEY,
+} from '@/shared/config';
 import { useLocale } from '@/shared/i18n';
 import { formatDayMonth } from '@/shared/lib';
-import { PageHeading, Panel, Section, SectionHeading } from '@/shared/ui';
+import {
+  PageHeading,
+  Panel,
+  Section,
+  SectionHeading,
+  TEXT_LINK_UNDERLINE,
+  TextLink,
+} from '@/shared/ui';
 import { PopularQuestions } from './popular-questions';
 import { QuestionCounter } from './question-counter';
 
@@ -44,8 +56,21 @@ export const PsychologistScreen = (): ReactNode => {
         </Section>
         <Section>
           <SectionHeading title={t('about.title')} />
-          <Panel>
-            <p className="m-0 text-body text-muted">{t('about.text')}</p>
+          <Panel className="flex flex-col items-start gap-3">
+            <h3 className="m-0 text-heading-lg font-extrabold tracking-heading">
+              {t('about.name')}
+            </h3>
+            <TextLink href={PSYCHOLOGIST_CONTACT.TELEGRAM} isExternal>
+              {t('about.telegram', { handle: PSYCHOLOGIST_CONTACT.HANDLE })}
+            </TextLink>
+            <p className="m-0 max-w-intro text-body">{t('about.text')}</p>
+            <TextLink
+              href={PSYCHOLOGIST_CONTACT.SITE}
+              isExternal
+              underline={TEXT_LINK_UNDERLINE.ALWAYS}
+            >
+              {t('about.site')}
+            </TextLink>
           </Panel>
         </Section>
       </main>

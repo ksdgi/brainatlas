@@ -18,7 +18,10 @@
   },
   "about": {
     "title": "About our psychologist",
-    "text": "Information about the psychologist will appear here soon."
+    "name": "Georgy Gegenava",
+    "text": "A qualified psychologist who has agreed to answer our subscribers’ questions in detail, free of charge.",
+    "site": "The psychologist’s website",
+    "telegram": "Telegram {{handle}}"
   },
   "counter": {
     "label": "Questions asked so far",
