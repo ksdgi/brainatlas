@@ -1,11 +1,25 @@
 {
   "meta": {
-    "title": "Ask the psychologist · Neuroctivity",
-    "description": "Ask a psychologist a question before the free session. You can stay anonymous: the name is optional."
+    "title": "Ask a psychologist · Neuroctivity",
+    "description": "Ask a psychologist a question for the next call. You can stay anonymous: the name is optional."
   },
-  "eyebrow": "A free session with a psychologist",
-  "title": "Ask the psychologist",
-  "lead": "The session takes place on {{date}}. Write your question in advance: the project team receives it and passes it to the psychologist.",
+  "eyebrow": "Free calls with a psychologist",
+  "title": "Ask a psychologist",
+  "lead": "On {{date}} we held a call with a psychologist. We received 40 questions in a week.",
+  "popular": {
+    "title": "The 3 most popular questions",
+    "first": "The first question will appear here soon.",
+    "second": "The second question will appear here soon.",
+    "third": "The third question will appear here soon."
+  },
+  "next": {
+    "title": "Ask the psychologist your question for the next call",
+    "date": "The date of the next call will be announced."
+  },
+  "about": {
+    "title": "About our psychologist",
+    "text": "Information about the psychologist will appear here soon."
+  },
   "counter": {
     "label": "Questions asked so far",
     "note": "The number updates about every half hour."
