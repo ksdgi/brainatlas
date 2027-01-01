@@ -60,9 +60,9 @@ export const PsychologistScreen = (): ReactNode => {
             <h3 className="m-0 text-heading-lg font-extrabold tracking-heading">
               {t('about.name')}
             </h3>
-            <span className="text-body font-semibold text-muted">
-              {PSYCHOLOGIST_CONTACT.HANDLE}
-            </span>
+            <TextLink href={PSYCHOLOGIST_CONTACT.TELEGRAM} isExternal>
+              {t('about.telegram', { handle: PSYCHOLOGIST_CONTACT.HANDLE })}
+            </TextLink>
             <p className="m-0 max-w-intro text-body">{t('about.text')}</p>
             <TextLink
               href={PSYCHOLOGIST_CONTACT.SITE}
