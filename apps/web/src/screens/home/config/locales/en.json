@@ -9,7 +9,8 @@
     "lead": "Learn about neurons, the senses, memory, sleep and movement through clear explanations, an interactive atlas and scientific sources.",
     "start": "Start learning →",
     "openBook": "Open the workbook",
-    "partner": "In partnership with a qualified, certified psychologist",
+    "partnerLabel": "In partnership with:",
+    "partnerName": "Qualified psychologist Georgy Gegenava",
     "atlasFrameTitle": "Interactive translucent 3D brain model",
     "atlasPreviewAlt": "Translucent 3D brain model: the cortex and deep structures",
     "openFullAtlas": "Open the 3D atlas"
